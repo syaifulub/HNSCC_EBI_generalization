@@ -1,0 +1,15 @@
+digraph G {
+  graph [rankdir=TB, nodesep=0.3, ranksep=0.28, fontname="Helvetica", bgcolor="white", dpi=300, pad=0.2];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, penwidth=1.2, margin="0.18,0.09", width=6.4];
+  edge  [color="#444444", arrowsize=0.7, penwidth=1.1];
+  data [fillcolor="#E8EEF8", color="#4A6FA5", label=<<B>Electric Bioimpedance H&amp;N Dataset</B><BR/>43 patients · 2,015 ex vivo measurements · 10 frequencies (10–100 kHz) × 2 channels<BR/>cartilage · lymph node · mucosa · muscle · skin>];
+  fe [fillcolor="#E9F4EA", color="#4E8F5A", label=<<B>Frequency-response representations</B><BR/>Raw20 · FE96: local differences, baseline-normalized, band, log-frequency descriptors<BR/>(composite norm M<SUB>f</SUB> excluded; FE106 retained as sensitivity analysis)>];
+  cv [fillcolor="#FBF1DC", color="#B8862B", label=<<B>(1) Patient-disjoint performance estimation</B><BR/>5-fold StratifiedGroupKFold · 10 repeated partitions · leave-one-patient-out<BR/>selection, scaling, thresholds and recalibration learned on training patients only>];
+  subgraph cluster_fold { label=<<B>Inside each training fold only</B>>; labeljust="l"; fontname="Helvetica"; fontsize=10; fontcolor="#2F5597"; style="dashed,rounded"; color="#7F9CC9"; margin=12;
+    tr [fillcolor="#EEF3FB", color="#7F9CC9", label=<Random Forest (Raw20, FE96, Top-10, Top-30) · baselines (logistic, tissue only)<BR/>ensembles · tuned MLP (inner grouped CV) · deep sequence models>];
+    io [fillcolor="#EEF3FB", color="#7F9CC9", label=<inner grouped CV → 90%-sensitivity threshold and Platt recalibration>];
+    tr -> io; }
+  ev [fillcolor="#E9F4EA", color="#4E8F5A", label=<<B>(2) Representation assessment</B><BR/>measurement-level and patient-weighted ROC-AUC · within-patient AUC · operating points<BR/>feature-family and shape-versus-level ablation · patient-bootstrap selection stability · calibration>];
+  he [fillcolor="#FBEAEA", color="#B85450", label=<<B>(3) Patient- and tissue-heterogeneity analysis</B><BR/>patient-level errors · tissue-specific models with patient-cluster CIs · tissue-aware models<BR/>exploratory healthy-tissue referencing with label-free control>];
+  data -> fe -> cv -> tr; io -> ev -> he;
+}
