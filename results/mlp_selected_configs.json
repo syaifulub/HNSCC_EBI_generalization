@@ -1,0 +1,16 @@
+{
+ "Raw20": [
+  "{'hidden_layer_sizes': (32, 16), 'alpha': 0.1, 'max_iter': 100}",
+  "{'hidden_layer_sizes': (32, 16), 'alpha': 0.1, 'max_iter': 100}",
+  "{'hidden_layer_sizes': (32, 16), 'alpha': 0.1, 'max_iter': 300}",
+  "{'hidden_layer_sizes': (32, 16), 'alpha': 0.001, 'max_iter': 100}",
+  "{'hidden_layer_sizes': (32, 16), 'alpha': 0.001, 'max_iter': 300}"
+ ],
+ "FE96": [
+  "{'hidden_layer_sizes': (32, 16), 'alpha': 0.1, 'max_iter': 100}",
+  "{'hidden_layer_sizes': (16,), 'alpha': 0.1, 'max_iter': 100}",
+  "{'hidden_layer_sizes': (32, 16), 'alpha': 0.1, 'max_iter': 300}",
+  "{'hidden_layer_sizes': (16,), 'alpha': 0.1, 'max_iter': 300}",
+  "{'hidden_layer_sizes': (32, 16), 'alpha': 0.1, 'max_iter': 100}"
+ ]
+}

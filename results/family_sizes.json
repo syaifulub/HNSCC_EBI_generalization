@@ -1,0 +1,14 @@
+{
+ "FE96 (all)": 96,
+ "Raw only": 20,
+ "Local differences only": 36,
+ "Baseline-normalized only": 18,
+ "Band only": 10,
+ "Log-frequency only": 12,
+ "FE96 without Local differences": 60,
+ "FE96 without Baseline-normalized": 78,
+ "FE96 without Band": 86,
+ "FE96 without Log-frequency": 84,
+ "Shape-only descriptors": 66,
+ "Level-only descriptors": 30
+}

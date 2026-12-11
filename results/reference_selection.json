@@ -1,0 +1,12 @@
+{
+ "all_n": 2015,
+ "all_path_frac": 0.45905707196029777,
+ "all_patients": 43,
+ "elig_n": 1371,
+ "elig_path_frac": 0.3304157549234136,
+ "elig_patients": 38,
+ "excluded_pathological": 472,
+ "primary_FE96_auc_full": 0.6309090007438631,
+ "primary_FE96_auc_eligible": 0.6480820191701895,
+ "excluded_path_only_units": 28
+}

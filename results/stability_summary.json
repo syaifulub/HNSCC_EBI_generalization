@@ -1,0 +1,12 @@
+{
+ "n_bootstrap": 100,
+ "mean_pairwise_jaccard_top10": 0.20517325103308778,
+ "family_share_of_top10": {
+  "Band": 0.10400000000000001,
+  "Baseline-normalized": 0.021,
+  "Local differences": 0.396,
+  "Log-frequency": 0.302,
+  "Raw": 0.177
+ },
+ "n_features_prob_ge_0.5": 3
+}

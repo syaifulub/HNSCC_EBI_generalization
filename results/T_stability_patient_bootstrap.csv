@@ -1,0 +1,97 @@
+,selection_probability,family
+P_log_quad,0.74,Log-frequency
+P_log_rmse,0.67,Log-frequency
+P_log_r2,0.57,Log-frequency
+dX_8,0.45,Local differences
+dP_8,0.44,Local differences
+relP_8,0.4,Local differences
+relX_6,0.39,Local differences
+dP_5,0.37,Local differences
+X100,0.36,Raw
+P_log_slope,0.31,Log-frequency
+X_H_mean,0.3,Band
+X90,0.3,Raw
+P_LHdiff,0.29,Band
+dX_6,0.28,Local differences
+P10,0.26,Raw
+relX_8,0.25,Local differences
+X_log_rmse,0.24,Log-frequency
+dX_7,0.21,Local differences
+dP_0,0.18,Local differences
+X_log_auc,0.17,Log-frequency
+dP_3,0.17,Local differences
+dP_4,0.15,Local differences
+X70,0.15,Raw
+X50,0.15,Raw
+X_L_mean,0.14,Band
+P_log_intercept,0.14,Log-frequency
+X_M_mean,0.12,Band
+X_log_intercept,0.12,Log-frequency
+relX_3,0.11,Local differences
+P_L_mean,0.1,Band
+P20,0.1,Raw
+X10,0.09,Raw
+dP_1,0.09,Local differences
+X80,0.09,Raw
+X20,0.08,Raw
+relX_7,0.08,Local differences
+dP_2,0.07,Local differences
+dP_6,0.06,Local differences
+X_LHratio,0.06,Band
+relX_4,0.05,Local differences
+Prel10_3,0.05,Baseline-normalized
+X_log_r2,0.05,Log-frequency
+X30,0.04,Raw
+X60,0.04,Raw
+dP_7,0.04,Local differences
+X40,0.03,Raw
+P40,0.03,Raw
+P30,0.03,Raw
+relX_5,0.03,Local differences
+P_H_mean,0.02,Band
+Prel10_1,0.02,Baseline-normalized
+relP_4,0.02,Local differences
+Xrel10_9,0.02,Baseline-normalized
+relP_0,0.02,Local differences
+Xrel10_3,0.02,Baseline-normalized
+Prel10_6,0.02,Baseline-normalized
+Xrel10_7,0.02,Baseline-normalized
+Xrel10_6,0.02,Baseline-normalized
+dX_5,0.02,Local differences
+relP_7,0.02,Local differences
+P60,0.01,Raw
+relX_0,0.01,Local differences
+dX_1,0.01,Local differences
+dX_3,0.01,Local differences
+P_M_mean,0.01,Band
+Prel10_4,0.01,Baseline-normalized
+Xrel10_8,0.01,Baseline-normalized
+Xrel10_5,0.01,Baseline-normalized
+relP_5,0.01,Local differences
+Prel10_5,0.01,Baseline-normalized
+P_log_auc,0.01,Log-frequency
+relP_1,0.01,Local differences
+dX_0,0.01,Local differences
+P100,0.01,Raw
+relX_2,0.0,Local differences
+relX_1,0.0,Local differences
+P90,0.0,Raw
+P50,0.0,Raw
+P70,0.0,Raw
+P80,0.0,Raw
+dX_4,0.0,Local differences
+dX_2,0.0,Local differences
+X_LHdiff,0.0,Band
+X_log_quad,0.0,Log-frequency
+Xrel10_2,0.0,Baseline-normalized
+Xrel10_1,0.0,Baseline-normalized
+Xrel10_4,0.0,Baseline-normalized
+X_log_slope,0.0,Log-frequency
+relP_2,0.0,Local differences
+Prel10_2,0.0,Baseline-normalized
+relP_3,0.0,Local differences
+relP_6,0.0,Local differences
+Prel10_9,0.0,Baseline-normalized
+Prel10_8,0.0,Baseline-normalized
+Prel10_7,0.0,Baseline-normalized
+P_LHratio,0.0,Band

@@ -1,0 +1,26 @@
+{
+ "n_patients": 43,
+ "acc_median": 0.5957446808510638,
+ "acc_q1": 0.47684210526315784,
+ "acc_q3": 0.6955882352941176,
+ "n_acc_below_05": 12,
+ "within_auc_n": 37,
+ "within_auc_median": 0.6894736842105262,
+ "within_auc_q1": 0.6010466988727858,
+ "within_auc_q3": 0.75,
+ "within_auc_below_05": 7,
+ "within_auc_ge_07": 18,
+ "spearman_acc_vs_n": 0.12192541873214563,
+ "spearman_acc_vs_pathfrac": -0.0850975594817499,
+ "acc_by_site": {
+  "Ipopharynx": 0.7217948717948718,
+  "Larynx": 0.664319248826291,
+  "Nasal cavity": 0.3833333333333333,
+  "Oral Cavity": 0.5348274410774411,
+  "Oropharynx": 0.7272727272727273,
+  "Skin": 0.624031007751938,
+  "Unknown Primary": 0.45
+ },
+ "sd_mean_p_healthy_across_patients": 0.10958690935891867,
+ "sd_mean_p_path_across_patients": 0.12255000674205459
+}

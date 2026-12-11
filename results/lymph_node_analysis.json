@@ -1,0 +1,74 @@
+{
+ "direction_lymph": {
+  "X10": {
+   "n_patients": 1,
+   "frac_pathologic_higher": 1.0
+  },
+  "X50": {
+   "n_patients": 1,
+   "frac_pathologic_higher": 1.0
+  },
+  "X100": {
+   "n_patients": 1,
+   "frac_pathologic_higher": 1.0
+  },
+  "P10": {
+   "n_patients": 1,
+   "frac_pathologic_higher": 0.0
+  },
+  "P50": {
+   "n_patients": 1,
+   "frac_pathologic_higher": 0.0
+  },
+  "P_log_r2": {
+   "n_patients": 1,
+   "frac_pathologic_higher": 0.0
+  },
+  "P_log_slope": {
+   "n_patients": 1,
+   "frac_pathologic_higher": 1.0
+  },
+  "X_log_slope": {
+   "n_patients": 1,
+   "frac_pathologic_higher": 1.0
+  }
+ },
+ "direction_mucosa": {
+  "X10": {
+   "n_patients": 17,
+   "frac_pathologic_higher": 0.17647058823529413
+  },
+  "X50": {
+   "n_patients": 17,
+   "frac_pathologic_higher": 0.17647058823529413
+  },
+  "X100": {
+   "n_patients": 17,
+   "frac_pathologic_higher": 0.11764705882352941
+  },
+  "P10": {
+   "n_patients": 17,
+   "frac_pathologic_higher": 0.8823529411764706
+  },
+  "P50": {
+   "n_patients": 17,
+   "frac_pathologic_higher": 0.8235294117647058
+  },
+  "P_log_r2": {
+   "n_patients": 17,
+   "frac_pathologic_higher": 0.8235294117647058
+  },
+  "P_log_slope": {
+   "n_patients": 17,
+   "frac_pathologic_higher": 0.17647058823529413
+  },
+  "X_log_slope": {
+   "n_patients": 17,
+   "frac_pathologic_higher": 0.35294117647058826
+  }
+ },
+ "within_patient_auc_lymph": {
+  "2019121386": 0.9137931034482759
+ },
+ "median_within_patient_auc_lymph": 0.9137931034482759
+}
