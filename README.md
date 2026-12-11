@@ -2,8 +2,7 @@
 
 Code, data, and results for the manuscript
 
-> **Reassessing Patient-Independent Generalization in Head and Neck Cancer Bioimpedance Classification: A Leakage-Aware Reanalysis of Spectral Features and Patient and Tissue Heterogeneity**
-> Syaiful Anam, Ahmad Zarkasi, Zahari Md Rodzi. Submitted to *Biomedical Engineering Letters*.
+> **Reassessing Patient-Independent Generalization in Head and Neck Cancer Bioimpedance Classification: A Leakage-Aware Reanalysis of Spectral Features and Patient and Tissue Heterogeneity** Submitted to *Biomedical Engineering Letters*.
 
 The repository re-analyses a public ex vivo electrical bioimpedance (EBI) dataset of head and neck squamous cell carcinoma (2,015 measurements, 43 patients) under strictly patient-disjoint validation. It contains everything needed to reproduce the tables and figures of the manuscript and Online Resource 1: the data, the analysis code, the patient-fold assignments, the out-of-fold predictions of every model, and the result tables.
 
