@@ -145,6 +145,3 @@ If you use this code, please cite the manuscript above (citation details will be
 
 The code (`code/`, `notebooks/`, `run_all.sh`) and the derived result tables and figures are released under the MIT License; see `LICENSE`. The dataset in `data/Dataset_EBI.csv` is not covered by the MIT License: it was published by F. Missale on Mendeley Data under the Creative Commons Attribution 4.0 International licence (CC BY 4.0) and is redistributed here unchanged, with attribution.
 
-## Contact
-
-Syaiful Anam, Department of Mathematics, Universitas Brawijaya, Malang, Indonesia — syaiful@ub.ac.id
