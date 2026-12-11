@@ -1,0 +1,16 @@
+{
+  "data": "Dataset_EBI.csv",
+  "folds": "out/folds_primary.csv",
+  "out": "out_dl",
+  "make_folds": false,
+  "max_epochs": 100,
+  "seeds": 5,
+  "inner_splits": 3,
+  "models": [
+    "CNN",
+    "LSTM",
+    "DenseNet1D",
+    "TCN",
+    "Transformer"
+  ]
+}
